@@ -12,7 +12,7 @@ Upgrading the entire package.json to the latest versions in one go is not a good
 * Dependencies are installed in the `node_modules/` folder
 * Run `yarn install` to install all the dependencies
 * [Optional] Clean out `node_modules/` before running `yarn install` if you see errors
-### Look out for these packages
+#### Look out for these packages
 1. csv-parse
 2. All grunt-* packages
 3. nodemailer
