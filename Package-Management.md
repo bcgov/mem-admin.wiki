@@ -32,8 +32,14 @@ Errors that look like this usually mean jenkins did not like some package(s), th
 * Run `bower install` to install all the dependencies
 * [Optional] Clean out `public/lib/` before running `bower install` if you see errors
 #### Packages to look out for
+1. angular-mocks
+2. angular-cookies
+3. angular-bootstrap
+4. angular-ui-utils: 'bower' - don't change this.
+5. lodash - might break a lot of code.
 
-***
+#### Angular-sanitize errors
+You might have noticed the angular-sanitize errors on your chrome/firefox console. This can be fixed by making sure all angular-* versions point to 1.6.7. Doing that will kill the application (because of the packages listed above), and therefore, for now, we have to live with it.
 
 ## npm -> yarn
 
