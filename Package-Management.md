@@ -1,7 +1,7 @@
-# Upgrading versions in package.json
+## Upgrading versions in package.json
 
-# Upgrading versions in bower.json
+## Upgrading versions in bower.json
 
-# npm -> yarn
+## npm -> yarn
 
-# bower -> yarn (TODO)
+## bower -> yarn (TODO)
