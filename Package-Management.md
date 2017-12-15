@@ -31,7 +31,7 @@ Exiting "Trigger OpenShift Build" unsuccessfully; build "mem-mmt-build-x" did no
 
 error: build error: non-zero (13) exit code from registry.access.redhat.com
 ```
-Errors that look like this usually mean jenkins did not like some package(s), the details of which we never get to know. Therefore, do [this](#upgrading-versions-in-package.json)
+Errors that look like this usually mean jenkins did not like some package(s), the details of which we never get to know. Therefore, do [this](#upgrading-versions-in-packagejson)
 
 ## Upgrading versions in bower.json
 
