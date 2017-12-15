@@ -12,7 +12,7 @@ Upgrading the entire package.json to the latest versions in one go is not a good
 * Dependencies are installed in the `node_modules/` folder
 * Run `yarn install` to install all the dependencies
 * [Optional] Clean out `node_modules/` before running `yarn install` if you see errors
-#### Look out for these packages
+#### Packages to look out for
 1. csv-parse
 2. All grunt-* packages
 3. nodemailer
@@ -31,6 +31,9 @@ Errors that look like this usually mean jenkins did not like some package(s), th
 * Dependencies are installed in the `public/lib/` folder
 * Run `bower install` to install all the dependencies
 * [Optional] Clean out `public/lib/` before running `bower install` if you see errors
+#### Packages to look out for
+
+***
 
 ## npm -> yarn
 
